@@ -31,6 +31,9 @@ git pull origin master
 ```
 
 ### Useful resources
-* 
+* [Ionic HTML elements](http://ionicframework.com/docs/components)
+* [Form inputs](http://ionicframework.com/html5-input-types/)
 * [Ionic demos on Codepen](codepen.io/ionic/public-list/)
-http://forum.ionicframework.com/t/can-i-build-gps-logging-on-map-in-ionic/9296/9
+* [Ionic blogpost about GPS tracking](http://forum.ionicframework.com/t/can-i-build-gps-logging-on-map-in-ionic/9296/9)
+* [General HTML tutorials](http://www.codecademy.com/en/tracks/web)
+* [Angular (js) documentation](https://docs.angularjs.org/guide/controller)
