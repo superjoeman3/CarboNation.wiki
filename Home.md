@@ -37,3 +37,4 @@ git pull origin master
 * [Ionic blogpost about GPS tracking](http://forum.ionicframework.com/t/can-i-build-gps-logging-on-map-in-ionic/9296/9)
 * [General HTML tutorials](http://www.codecademy.com/en/tracks/web)
 * [Angular (js) documentation](https://docs.angularjs.org/guide/controller)
+* [Get distance from lat/lng](http://andrew.hedges.name/experiments/haversine/)
